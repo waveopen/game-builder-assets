@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "total": 58,
+  "format": "webp",
+  "max_width": 1024,
+  "quality": 82,
+  "categories": [
+    "숲·자연",
+    "물·해안·빙설",
+    "사막·산악·화산",
+    "고대·동양·마을",
+    "판타지·마법·하늘",
+    "다크·으스스",
+    "SF·사이버·특수"
+  ],
+  "backgrounds": [
+    {
+      "id": "meadow",
+      "name_ko": "초원 언덕",
+      "category": "숲·자연",
+      "file": "backgrounds/meadow.webp"
+    },
+    {
+      "id": "sakura",
+      "name_ko": "벚꽃 정원",
+      "category": "숲·자연",
+      "file": "backgrounds/sakura.webp"
+    },
+    {
+      "id": "emerald_bamboo",
+      "name_ko": "대나무 숲 공터",
+      "category": "숲·자연",
+      "file": "backgrounds/emerald_bamboo.webp"
+    },
+    {
+      "id": "autumn_maple",
+      "name_ko": "붉은 단풍 계곡",
+      "category": "숲·자연",
+      "file": "backgrounds/autumn_maple.webp"
+    },
+    {
+      "id": "giant_mushroom",
+      "name_ko": "거대 버섯 동굴 숲",
+      "category": "숲·자연",
+      "file": "backgrounds/giant_mushroom.webp"
+    },
+    {
+      "id": "enchanted_moss",
+      "name_ko": "요정 이끼 숲",
+      "category": "숲·자연",
+      "file": "backgrounds/enchanted_moss.webp"
+    },
+    {
+      "id": "golden_wheat",
+      "name_ko": "황금 밀밭 언덕",
+      "category": "숲·자연",
+      "file": "backgrounds/golden_wheat.webp"
+    },
+    {
+      "id": "pine_highland",
+      "name_ko": "고산 소나무 고원",
+      "category": "숲·자연",
+      "file": "backgrounds/pine_highland.webp"
+    },
+    {
+      "id": "swamp_marsh",
+      "name_ko": "안개 낀 녹색 늪지",
+      "category": "숲·자연",
+      "file": "backgrounds/swamp_marsh.webp"
+    },
+    {
+      "id": "sunflower_field",
+      "name_ko": "해바라기 들판",
+      "category": "숲·자연",
+      "file": "backgrounds/sunflower_field.webp"
+    },
+    {
+      "id": "snow",
+      "name_ko": "눈 덮인 설원",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/snow.webp"
+    },
+    {
+      "id": "coral",
+      "name_ko": "산호초 해변",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/coral.webp"
+    },
+    {
+      "id": "tropical_beach",
+      "name_ko": "열대 백사장 해변",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/tropical_beach.webp"
+    },
+    {
+      "id": "pirate_cove",
+      "name_ko": "해적 만 바위해안",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/pirate_cove.webp"
+    },
+    {
+      "id": "frozen_glacier",
+      "name_ko": "푸른 빙하 평원",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/frozen_glacier.webp"
+    },
+    {
+      "id": "ice_castle_yard",
+      "name_ko": "얼음 성 안뜰",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/ice_castle_yard.webp"
+    },
+    {
+      "id": "lotus_pond",
+      "name_ko": "연꽃 연못 정원",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/lotus_pond.webp"
+    },
+    {
+      "id": "misty_waterfall",
+      "name_ko": "안개 폭포 바위터",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/misty_waterfall.webp"
+    },
+    {
+      "id": "salt_flats",
+      "name_ko": "거울 소금사막",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/salt_flats.webp"
+    },
+    {
+      "id": "shipwreck_shore",
+      "name_ko": "난파선 해안가",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/shipwreck_shore.webp"
+    },
+    {
+      "id": "desert",
+      "name_ko": "사막 모래언덕",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/desert.webp"
+    },
+    {
+      "id": "lava",
+      "name_ko": "용암 지대",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/lava.webp"
+    },
+    {
+      "id": "sand_oasis",
+      "name_ko": "사막 오아시스",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/sand_oasis.webp"
+    },
+    {
+      "id": "red_mesa",
+      "name_ko": "붉은 메사 협곡",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/red_mesa.webp"
+    },
+    {
+      "id": "obsidian_crater",
+      "name_ko": "흑요석 분화구",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/obsidian_crater.webp"
+    },
+    {
+      "id": "sulfur_springs",
+      "name_ko": "유황 온천 지대",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/sulfur_springs.webp"
+    },
+    {
+      "id": "granite_peaks",
+      "name_ko": "화강암 산 정상",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/granite_peaks.webp"
+    },
+    {
+      "id": "canyon_bridge",
+      "name_ko": "협곡 암석 대지",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/canyon_bridge.webp"
+    },
+    {
+      "id": "amber_badlands",
+      "name_ko": "호박빛 황무지",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/amber_badlands.webp"
+    },
+    {
+      "id": "ash_wastes",
+      "name_ko": "화산재 황야",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/ash_wastes.webp"
+    },
+    {
+      "id": "hanok_courtyard",
+      "name_ko": "전통 한옥 마당",
+      "category": "고대·동양·마을",
+      "file": "backgrounds/hanok_courtyard.webp"
+    },
+    {
+      "id": "shrine_terrace",
+      "name_ko": "동양 산사 돌마당",
+      "category": "고대·동양·마을",
+      "file": "backgrounds/shrine_terrace.webp"
+    },
+    {
+      "id": "stone_colosseum",
+      "name_ko": "고대 원형 경기장",
+      "category": "고대·동양·마을",
+      "file": "backgrounds/stone_colosseum.webp"
+    },
+    {
+      "id": "egypt_ruins",
+      "name_ko": "고대 사막 신전",
+      "category": "고대·동양·마을",
+      "file": "backgrounds/egypt_ruins.webp"
+    },
+    {
+      "id": "medieval_plaza",
+      "name_ko": "중세 돌바닥 광장",
+      "category": "고대·동양·마을",
+      "file": "backgrounds/medieval_plaza.webp"
+    },
+    {
+      "id": "market_square",
+      "name_ko": "아기자기한 장터 광장",
+      "category": "고대·동양·마을",
+      "file": "backgrounds/market_square.webp"
+    },
+    {
+      "id": "windmill_farm",
+      "name_ko": "풍차 농장 잔디터",
+      "category": "고대·동양·마을",
+      "file": "backgrounds/windmill_farm.webp"
+    },
+    {
+      "id": "cobble_harbor",
+      "name_ko": "석조 항구 부두",
+      "category": "고대·동양·마을",
+      "file": "backgrounds/cobble_harbor.webp"
+    },
+    {
+      "id": "sky_island",
+      "name_ko": "구름 위 하늘섬",
+      "category": "판타지·마법·하늘",
+      "file": "backgrounds/sky_island.webp"
+    },
+    {
+      "id": "crystal_cavern",
+      "name_ko": "보라빛 수정 동굴",
+      "category": "판타지·마법·하늘",
+      "file": "backgrounds/crystal_cavern.webp"
+    },
+    {
+      "id": "starlight_meadow",
+      "name_ko": "별빛 밤 초원",
+      "category": "판타지·마법·하늘",
+      "file": "backgrounds/starlight_meadow.webp"
+    },
+    {
+      "id": "floating_ruins",
+      "name_ko": "공중 부유 유적",
+      "category": "판타지·마법·하늘",
+      "file": "backgrounds/floating_ruins.webp"
+    },
+    {
+      "id": "rainbow_garden",
+      "name_ko": "파스텔 요정 정원",
+      "category": "판타지·마법·하늘",
+      "file": "backgrounds/rainbow_garden.webp"
+    },
+    {
+      "id": "rune_sanctuary",
+      "name_ko": "고대 룬 마법진 성소",
+      "category": "판타지·마법·하늘",
+      "file": "backgrounds/rune_sanctuary.webp"
+    },
+    {
+      "id": "dungeon",
+      "name_ko": "던전 석실",
+      "category": "다크·으스스",
+      "file": "backgrounds/dungeon.webp"
+    },
+    {
+      "id": "moonlit_graveyard",
+      "name_ko": "달빛 묘지",
+      "category": "다크·으스스",
+      "file": "backgrounds/moonlit_graveyard.webp"
+    },
+    {
+      "id": "haunted_manor",
+      "name_ko": "유령 저택 정원",
+      "category": "다크·으스스",
+      "file": "backgrounds/haunted_manor.webp"
+    },
+    {
+      "id": "poison_bog",
+      "name_ko": "보라색 독 늪",
+      "category": "다크·으스스",
+      "file": "backgrounds/poison_bog.webp"
+    },
+    {
+      "id": "bone_desert",
+      "name_ko": "거대 뼈 사막",
+      "category": "다크·으스스",
+      "file": "backgrounds/bone_desert.webp"
+    },
+    {
+      "id": "blood_altar",
+      "name_ko": "붉은 달 제단",
+      "category": "다크·으스스",
+      "file": "backgrounds/blood_altar.webp"
+    },
+    {
+      "id": "dark_crypt",
+      "name_ko": "지하 석실 납골당",
+      "category": "다크·으스스",
+      "file": "backgrounds/dark_crypt.webp"
+    },
+    {
+      "id": "space",
+      "name_ko": "우주 기지",
+      "category": "SF·사이버·특수",
+      "file": "backgrounds/space.webp"
+    },
+    {
+      "id": "cyber_rooftop",
+      "name_ko": "네온 사이버 옥상",
+      "category": "SF·사이버·특수",
+      "file": "backgrounds/cyber_rooftop.webp"
+    },
+    {
+      "id": "mars_base",
+      "name_ko": "화성 기지 평지",
+      "category": "SF·사이버·특수",
+      "file": "backgrounds/mars_base.webp"
+    },
+    {
+      "id": "clockwork_hall",
+      "name_ko": "톱니바퀴 스팀펑크 홀",
+      "category": "SF·사이버·특수",
+      "file": "backgrounds/clockwork_hall.webp"
+    },
+    {
+      "id": "candy_land",
+      "name_ko": "알록달록 캔디 왕국",
+      "category": "SF·사이버·특수",
+      "file": "backgrounds/candy_land.webp"
+    },
+    {
+      "id": "toy_desk",
+      "name_ko": "나무 책상 장난감 전장",
+      "category": "SF·사이버·특수",
+      "file": "backgrounds/toy_desk.webp"
+    },
+    {
+      "id": "alien_jungle",
+      "name_ko": "외계 형광 정글",
+      "category": "SF·사이버·특수",
+      "file": "backgrounds/alien_jungle.webp"
+    }
+  ]
+}

@@ -54,5 +54,287 @@
     "lightning_tower",
     "gold_mine"
   ],
-  "total": 180
+  "total": 180,
+  "extended_styles": [
+    "retro8bit"
+  ],
+  "retro8bit": {
+    "id": "retro8bit",
+    "name_ko": "클래식 8비트 레트로",
+    "name_en": "Classic 8-bit Retro",
+    "base": "https://waveopen.github.io/game-builder-assets/assets/retro8bit/",
+    "url_pattern": "{base}{folder}/{name}.webp",
+    "folders": {
+      "hero": "chars",
+      "mob": "chars",
+      "mid": "chars",
+      "boss": "chars",
+      "castle": "castles",
+      "tower": "castles"
+    },
+    "size": 256,
+    "sprite_total": 45,
+    "slots": {
+      "hero": [
+        {
+          "name": "knight",
+          "ko": "기사"
+        },
+        {
+          "name": "archer",
+          "ko": "궁수"
+        },
+        {
+          "name": "fire_mage",
+          "ko": "화염 마법사"
+        },
+        {
+          "name": "ice_mage",
+          "ko": "빙결 마법사"
+        },
+        {
+          "name": "cleric",
+          "ko": "성직자"
+        },
+        {
+          "name": "rogue",
+          "ko": "도적"
+        },
+        {
+          "name": "paladin",
+          "ko": "팔라딘"
+        },
+        {
+          "name": "ranger",
+          "ko": "레인저"
+        },
+        {
+          "name": "alchemist",
+          "ko": "연금술사"
+        }
+      ],
+      "mob": [
+        {
+          "name": "slime",
+          "ko": "슬라임"
+        },
+        {
+          "name": "bat",
+          "ko": "박쥐"
+        },
+        {
+          "name": "goblin",
+          "ko": "고블린"
+        },
+        {
+          "name": "skeleton_soldier",
+          "ko": "해골 병사"
+        },
+        {
+          "name": "mushroom",
+          "ko": "버섯 몹"
+        },
+        {
+          "name": "sand_scorpion",
+          "ko": "모래 전갈"
+        },
+        {
+          "name": "ice_fairy",
+          "ko": "얼음 요정"
+        },
+        {
+          "name": "fire_imp",
+          "ko": "불 도깨비"
+        },
+        {
+          "name": "armor_beetle",
+          "ko": "갑옷 딱정벌레"
+        }
+      ],
+      "mid": [
+        {
+          "name": "orc_warrior",
+          "ko": "오크 전사"
+        },
+        {
+          "name": "wraith_knight",
+          "ko": "망령 기사"
+        },
+        {
+          "name": "rock_golem",
+          "ko": "바위 골렘"
+        },
+        {
+          "name": "viper_beast",
+          "ko": "독사 마수"
+        },
+        {
+          "name": "thunder_spirit",
+          "ko": "번개 정령"
+        },
+        {
+          "name": "mimic_chest",
+          "ko": "미믹 상자"
+        },
+        {
+          "name": "werewolf",
+          "ko": "늑대인간"
+        },
+        {
+          "name": "pirate_captain",
+          "ko": "해적 선장"
+        },
+        {
+          "name": "giant_spider",
+          "ko": "거대 거미"
+        }
+      ],
+      "boss": [
+        {
+          "name": "fire_dragon",
+          "ko": "화염 드래곤"
+        },
+        {
+          "name": "frost_lich",
+          "ko": "빙결 리치"
+        },
+        {
+          "name": "dark_lord",
+          "ko": "암흑 마왕"
+        },
+        {
+          "name": "deep_kraken",
+          "ko": "심해 크라켄"
+        },
+        {
+          "name": "mech_titan",
+          "ko": "기계 거신"
+        },
+        {
+          "name": "golden_sphinx",
+          "ko": "황금 스핑크스"
+        },
+        {
+          "name": "ancient_treant",
+          "ko": "고대 나무 거인"
+        },
+        {
+          "name": "thunder_griffin",
+          "ko": "천둥 그리폰"
+        },
+        {
+          "name": "void_eyeball",
+          "ko": "공허 눈알 보스"
+        }
+      ],
+      "castle": [
+        {
+          "name": "wooden_keep",
+          "ko": "나무 성채"
+        },
+        {
+          "name": "stone_keep",
+          "ko": "돌 성채"
+        },
+        {
+          "name": "royal_castle",
+          "ko": "왕국 대성"
+        }
+      ],
+      "tower": [
+        {
+          "name": "arrow_tower",
+          "ko": "화살 탑"
+        },
+        {
+          "name": "cannon_tower",
+          "ko": "대포 탑"
+        },
+        {
+          "name": "flame_tower",
+          "ko": "화염 탑"
+        },
+        {
+          "name": "frost_tower",
+          "ko": "빙결 탑"
+        },
+        {
+          "name": "lightning_tower",
+          "ko": "번개 탑"
+        },
+        {
+          "name": "light_sanctuary",
+          "ko": "빛의 성소"
+        }
+      ]
+    },
+    "backgrounds": {
+      "base": "https://waveopen.github.io/game-builder-assets/backgrounds/",
+      "url_pattern": "{base}{id}.webp",
+      "size": "1024x576",
+      "total": 12,
+      "items": [
+        {
+          "id": "retro8bit_meadow_day",
+          "name_ko": "초원 낮",
+          "category": "숲·자연"
+        },
+        {
+          "id": "retro8bit_meadow_sunset",
+          "name_ko": "초원 노을",
+          "category": "숲·자연"
+        },
+        {
+          "id": "retro8bit_forest",
+          "name_ko": "숲속",
+          "category": "숲·자연"
+        },
+        {
+          "id": "retro8bit_desert_ruins",
+          "name_ko": "사막 유적",
+          "category": "사막·산악·화산"
+        },
+        {
+          "id": "retro8bit_snowfield",
+          "name_ko": "눈밭 설원",
+          "category": "물·해안·빙설"
+        },
+        {
+          "id": "retro8bit_volcano_lava",
+          "name_ko": "화산 용암지대",
+          "category": "사막·산악·화산"
+        },
+        {
+          "id": "retro8bit_night_castle_ruins",
+          "name_ko": "밤하늘 성터",
+          "category": "다크·으스스"
+        },
+        {
+          "id": "retro8bit_beach_sea",
+          "name_ko": "바다 해변",
+          "category": "물·해안·빙설"
+        },
+        {
+          "id": "retro8bit_sky_island",
+          "name_ko": "하늘섬 구름",
+          "category": "판타지·마법·하늘"
+        },
+        {
+          "id": "retro8bit_crystal_cave",
+          "name_ko": "동굴 수정광산",
+          "category": "다크·으스스"
+        },
+        {
+          "id": "retro8bit_dungeon_hall",
+          "name_ko": "던전 석실",
+          "category": "다크·으스스"
+        },
+        {
+          "id": "retro8bit_neon_space",
+          "name_ko": "우주 별빛 네온",
+          "category": "SF·사이버·특수"
+        }
+      ]
+    }
+  }
 }

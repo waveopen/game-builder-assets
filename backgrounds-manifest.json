@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 58,
+  "total": 70,
   "format": "webp",
   "max_width": 1024,
   "quality": 82,
@@ -361,6 +361,90 @@
       "name_ko": "외계 형광 정글",
       "category": "SF·사이버·특수",
       "file": "backgrounds/alien_jungle.webp"
+    },
+    {
+      "id": "retro8bit_meadow_day",
+      "name_ko": "초원 낮",
+      "category": "숲·자연",
+      "file": "backgrounds/retro8bit_meadow_day.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_meadow_sunset",
+      "name_ko": "초원 노을",
+      "category": "숲·자연",
+      "file": "backgrounds/retro8bit_meadow_sunset.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_forest",
+      "name_ko": "숲속",
+      "category": "숲·자연",
+      "file": "backgrounds/retro8bit_forest.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_desert_ruins",
+      "name_ko": "사막 유적",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/retro8bit_desert_ruins.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_snowfield",
+      "name_ko": "눈밭 설원",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/retro8bit_snowfield.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_volcano_lava",
+      "name_ko": "화산 용암지대",
+      "category": "사막·산악·화산",
+      "file": "backgrounds/retro8bit_volcano_lava.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_night_castle_ruins",
+      "name_ko": "밤하늘 성터",
+      "category": "다크·으스스",
+      "file": "backgrounds/retro8bit_night_castle_ruins.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_beach_sea",
+      "name_ko": "바다 해변",
+      "category": "물·해안·빙설",
+      "file": "backgrounds/retro8bit_beach_sea.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_sky_island",
+      "name_ko": "하늘섬 구름",
+      "category": "판타지·마법·하늘",
+      "file": "backgrounds/retro8bit_sky_island.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_crystal_cave",
+      "name_ko": "동굴 수정광산",
+      "category": "다크·으스스",
+      "file": "backgrounds/retro8bit_crystal_cave.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_dungeon_hall",
+      "name_ko": "던전 석실",
+      "category": "다크·으스스",
+      "file": "backgrounds/retro8bit_dungeon_hall.webp",
+      "style": "retro8bit"
+    },
+    {
+      "id": "retro8bit_neon_space",
+      "name_ko": "우주 별빛 네온",
+      "category": "SF·사이버·특수",
+      "file": "backgrounds/retro8bit_neon_space.webp",
+      "style": "retro8bit"
     }
   ]
 }
